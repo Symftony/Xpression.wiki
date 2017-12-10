@@ -1,6 +1,14 @@
 # Xpression
 
-**Xpression** is a simple PHP library to convert human friendly expression into specific query. **Xpression** syntax would to be _smallest_ and _simplest_ as possible in order to create more complex query. **Xpression** combine many patterns like _`DSL`_ (Domain syntax language) and _`Specification`_. Many bridge adapter are provided  <a href="https://github.com/doctrine/doctrine2" target="_blank">_`ORM`_</a> <a href="https://github.com/doctrine/mongodb" target="_blank">_`mongodb`_</a> <a href="https://github.com/doctrine/collections" target="_blank">_`ArrayCollection`_</a> <a href="https://github.com/Symftony/Xpression/blob/master/src/Expr/ClosureExpressionBuilder.php" target="_blank">_`PHP closure`_</a> 
+**Xpression** is a simple PHP library to convert human friendly expression into specific query. **Xpression** syntax would to be _smallest_ and _simplest_ as possible in order to create more complex query. **Xpression** combine many patterns like _`DSL`_ (Domain syntax language) and _`Specification`_. 
+
+## Bridge
+
+Many bridge adapter are provided 
+ - _[`ORM`](Doctrine-ORM)_ 
+ - _[`mongodb`](Doctrine-mongodb)_  
+ - _[`ArrayCollection`](Doctrine-ArrayCollection)_ 
+ - _[`PHP closure`](Closure)_
 
 ## Demo
 
