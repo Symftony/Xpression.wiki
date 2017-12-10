@@ -8,9 +8,9 @@ You can try this library on <a href="http://symftony-xpression.herokuapp.com/" t
 
 ## Installation
 
-[Installation as library]()
+[Installation as library](Installation#installation-as-library)
 
-[Installation as bundle]()
+[Installation as bundle](Installation#installation-as-bundle)
 
 ## Documentation
 
