@@ -1,7 +1,7 @@
 
 # Doctrine Mongodb Expression
 
-/!\ ORM Expression doesn't support `not or` `xor`
+/!\ Mongodb Expression doesn't support `not or` `xor`
 
 These not supported operator was not allowed to use and the parser will throw `UnsupportedTokenTypeException`
 
